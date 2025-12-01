@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <group
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:translateX="50"
+        android:translateY="50">
+
+        <bitmap
+            android:src="@drawable/rankitlogo"
+            android:gravity="center" />
+    </group>
+
+</vector>
